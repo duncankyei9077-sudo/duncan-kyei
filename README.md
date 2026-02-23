@@ -1,0 +1,2 @@
+# duncan-kyei
+learning coding
